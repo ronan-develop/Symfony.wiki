@@ -5,7 +5,7 @@ Le travail du container de service, c'est de préparer des outils pour les rendr
 On peut connaitre tous ces services avec la commande :
 
 ```bash
-symfony console debug::autowiring
+symfony console debug::autowiring --all
 ```
 
 Les services présents dans cette longue liste, sont passés par `référence` afin de ne pas compromettre les performances.
