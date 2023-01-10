@@ -135,11 +135,11 @@ services:
 ```
 
 > Les alias sont utilisés par les bundles principaux pour permettre
-> aux services d'être auto-câblés. Par exemple, MonologBundle crée
+> aux services d'utiliser l'autowiring. Par exemple, MonologBundle crée
 > un service dont l'id est logger. Mais il ajoute également un 
-> alias : Psr\Log\LoggerInterfacequi pointe vers le loggerservice. 
-> C'est pourquoi les arguments avec indication de type Psr\Log\LoggerInterfacepeuvent
-> être câblés automatiquement.
+> alias : Psr\Log\LoggerInterface qui pointe vers le loggerservice. 
+> C'est pourquoi les arguments avec indication de type Psr\Log\LoggerInterface 
+> peuvent être câblés automatiquement.
 
 ℹ️ Il est possible d'aller [encore plus loin](https://symfony.com/doc/current/service_container/autowiring.html#working-with-interfaces)
 par exemple pour travailler avec des interfaces.
