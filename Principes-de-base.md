@@ -139,8 +139,8 @@ services:
 > C'est pourquoi les arguments avec indication de type Psr\Log\LoggerInterfacepeuvent
 > être câblés automatiquement.
 
-Il est possible d'aller [encore plus loin](https://symfony.com/doc/current/service_container/autowiring.html#working-with-interfaces)
-par exemple pour travailler avec des interfaces, mais ce n'est plus un principe de base.
+ℹ️ Il est possible d'aller [encore plus loin](https://symfony.com/doc/current/service_container/autowiring.html#working-with-interfaces)
+par exemple pour travailler avec des interfaces.
 
 
 
