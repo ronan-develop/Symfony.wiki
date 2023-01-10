@@ -25,7 +25,9 @@ Cette `"magie"` est rendue possible, en partie grâce à plusieurs fichiers:
 ![image](https://user-images.githubusercontent.com/118799163/211513438-38dd029b-4910-4b63-933c-c18caeed0801.png)
 
 `config/bundles.php`, lui s'occupe d'injecter dans le container de services, tous les `bundles` du framework grâce au composant
-`Symfony Flex`. Rien d'autre à faire ! Dès qu'un bundle est installé, il est ajouté a cette liste.
+`Symfony Flex`. 
+
+Rien d'autre à faire ! Dès qu'un bundle est installé, il est ajouté a cette liste.
 
 ![image](https://user-images.githubusercontent.com/118799163/211514157-9ab0d1d3-e182-4222-b553-f1de91cd0118.png)
 
