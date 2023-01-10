@@ -9,10 +9,10 @@ symfony console debug::autowiring --all
 ```
 
 Les services présents dans cette longue liste, sont passés par `référence` afin de ne pas compromettre les performances.
-Considérons quand même pour la suite qu'ils sont injectés dans le Container de Services.
 
 Un Controller, peut recevoir grâce au `type-hinting` n'importe lequel de ces services, car il est associé à une route
 pour la gestion de la requête.
+
 ```php
 #[Route('/', name: 'homepage')]
 NomDeMonController(Service $service)
