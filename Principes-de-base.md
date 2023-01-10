@@ -9,9 +9,10 @@ symfony console debug::autowiring
 ```
 
 Les services présents dans cette longue liste, sont passés par `référence` afin de ne pas compromettre les performances.
-Considérons quand même pour la suite qu'ils sont injecté dans le Container de Services.
+Considérons quand même pour la suite qu'ils sont injectés dans le Container de Services.
 
-Un Controller, peut recevoir grâce au `type-hinting` n'importe lequel de ces services, car il est associé à une route (orientation de la requête).
+Un Controller, peut recevoir grâce au `type-hinting` n'importe lequel de ces services, car il est associé à une route
+pour la gestion de la requête.
 ```php
 #[Route('/', name: 'homepage')]
 NomDeMonController(Service $service)
@@ -24,7 +25,7 @@ Cette `"magie"` est rendue possible, en partie grâce à plusieurs fichiers:
 ![image](https://user-images.githubusercontent.com/118799163/211513438-38dd029b-4910-4b63-933c-c18caeed0801.png)
 
 `config/bundles.php`, lui s'occupe d'injecter dans le container de services, tous les `bundles` du framework grâce au composant
-`Symfony Flex`. Rien d'autre à faire !
+`Symfony Flex`. Rien d'autre à faire ! Dès qu'un bundle est installé, il est ajouté a cette liste.
 
 ![image](https://user-images.githubusercontent.com/118799163/211514157-9ab0d1d3-e182-4222-b553-f1de91cd0118.png)
 
@@ -34,7 +35,7 @@ Cette `"magie"` est rendue possible, en partie grâce à plusieurs fichiers:
 parameters:
 
 services:
-    # default configuration for services in *this* file
+    # default configuration for services in this file
     _defaults:
         autowire: true      # Automatically injects dependencies in your services.
         autoconfigure: true # Automatically registers your services as commands, event subscribers, etc.
@@ -112,10 +113,7 @@ services:
 ```
 Toutefois injecter des services dans le container de cette méthode est envisageable.
 
-Explications:
-recherche un service dont `id` correspond exactement au `type-hinting` (passage par référence).
-
-Si l'on souhaite aller plus loin il est possible de créer des alias, par exemple l'id n'est
+Si l'on souhaite aller plus loin il est possible de créer des alias, où par exemple l'id n'est
 pas un nom de classe.
 
 ```yaml
@@ -134,7 +132,7 @@ services:
     App\Util\Service: '@app.service.transformer'
 ```
 
->  Les alias sont utilisés par les bundles principaux pour permettre
+> Les alias sont utilisés par les bundles principaux pour permettre
 > aux services d'être auto-câblés. Par exemple, MonologBundle crée
 > un service dont l'id est logger. Mais il ajoute également un 
 > alias : Psr\Log\LoggerInterfacequi pointe vers le loggerservice. 
